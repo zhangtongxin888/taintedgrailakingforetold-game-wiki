@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taintedgrailakingforetold-game.wiki/sitemap.xml
