@@ -1,9 +1,9 @@
 {
- "status": "pending",
+ "status": "live",
  "network": "adsterra",
  "units": {
-  "popunder": {"enabled": true, "src": "", "delay_ms": 0, "daily_cap": 0},
-  "social_bar": {"enabled": true, "src": "", "delay_ms": 4000, "daily_cap": 3}
+  "popunder": {"enabled": true, "src": "https://abscloud.org/1/9814c49a9858f291a847ac8f8caa9e8b", "delay_ms": 0, "daily_cap": 0},
+  "social_bar": {"enabled": true, "src": "https://bauval.org/14/546371ef7543aab34f500e18cae05368", "delay_ms": 4000, "daily_cap": 3}
  },
  "exclude_types": ["legal", "error", "tool"],
  "exclude_urls": []
