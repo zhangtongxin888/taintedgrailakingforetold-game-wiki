@@ -1,0 +1,97 @@
+{
+ "pages": [
+  {
+   "url": "/",
+   "type": "home",
+   "words": 547,
+   "links": 6,
+   "tables": 1
+  },
+  {
+   "url": "/release-date/",
+   "type": "hub",
+   "words": 590,
+   "links": 4,
+   "tables": 2
+  },
+  {
+   "url": "/gameplay/",
+   "type": "hub",
+   "words": 679,
+   "links": 5,
+   "tables": 1
+  },
+  {
+   "url": "/traversal/",
+   "type": "guide",
+   "words": 400,
+   "links": 6,
+   "tables": 1
+  },
+  {
+   "url": "/crafting/",
+   "type": "guide",
+   "words": 506,
+   "links": 6,
+   "tables": 1
+  },
+  {
+   "url": "/story/",
+   "type": "guide",
+   "words": 544,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/system-requirements/",
+   "type": "guide",
+   "words": 413,
+   "links": 4,
+   "tables": 1
+  },
+  {
+   "url": "/collectors-edition/",
+   "type": "guide",
+   "words": 344,
+   "links": 6,
+   "tables": 1
+  },
+  {
+   "url": "/faq/",
+   "type": "guide",
+   "words": 516,
+   "links": 5,
+   "tables": 1
+  },
+  {
+   "url": "/updates/",
+   "type": "updates",
+   "words": 433,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/links/",
+   "type": "links",
+   "words": 340,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/privacy/",
+   "type": "legal",
+   "words": 242,
+   "links": 0,
+   "tables": 0
+  },
+  {
+   "url": "/terms/",
+   "type": "legal",
+   "words": 185,
+   "links": 0,
+   "tables": 0
+  }
+ ],
+ "planned_not_written": [],
+ "warnings": []
+}

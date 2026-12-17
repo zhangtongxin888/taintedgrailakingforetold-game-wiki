@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "label": "Steam store page",
+      "url": "https://store.steampowered.com/app/5636180/",
+      "note": "Wishlist the game, watch the reveal trailer, and read the official description and Windows system requirements. App 5636180.",
+      "official": true
+    },
+    {
+      "label": "Official announcement (Fall of Avalon news hub)",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+      "note": "Questline / Awaken Realms post of 15 December 2026 with the Spring 2027 window, platforms, price, demo plan and Collector's Edition.",
+      "official": true
+    },
+    {
+      "label": "Official announcement (Conquest news hub)",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134416",
+      "note": "The same announcement addressed to Conquest players.",
+      "official": true
+    },
+    {
+      "label": "Tainted Grail website",
+      "url": "https://www.taintedgrail.com/",
+      "note": "Official website linked from the Steam store page.",
+      "official": true
+    },
+    {
+      "label": "Collector's Edition on Gamefound",
+      "url": "https://gamefound.com/en/projects/awaken-realms/TG-a-king-foretold-digital-game-collectors-edition",
+      "note": "Pre-order page for the Collector's Edition, limited to 1,000 copies.",
+      "official": true
+    },
+    {
+      "label": "Official Discord",
+      "url": "https://discord.gg/Hn5zJYV",
+      "note": "Discord linked from the Steam store page.",
+      "official": true
+    },
+    {
+      "label": "Reddit: r/TaintedGrailDigital",
+      "url": "https://www.reddit.com/r/TaintedGrailDigital/",
+      "note": "Subreddit linked from the Steam store page.",
+      "official": true
+    },
+    {
+      "label": "X: @TaintedGrail_AR",
+      "url": "https://x.com/TaintedGrail_AR",
+      "note": "Official X account linked from the Steam store page.",
+      "official": true
+    },
+    {
+      "label": "Bilibili",
+      "url": "https://space.bilibili.com/3546861547817449",
+      "note": "Bilibili account linked from the Steam store page.",
+      "official": true
+    },
+    {
+      "label": "Steam Community hub",
+      "url": "https://steamcommunity.com/app/5636180",
+      "note": "Discussions and community posts for app 5636180.",
+      "official": true
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "kind": "requirements",
+  "label": "System requirements",
+  "checked": "2026-12-16",
+  "columns": [
+    {
+      "key": "minimum",
+      "label": "Minimum"
+    },
+    {
+      "key": "recommended",
+      "label": "Recommended"
+    }
+  ],
+  "items": [
+    {
+      "id": "os",
+      "name": "OS",
+      "minimum": "Windows 10 64-bit",
+      "recommended": "Windows 10/11 (64-bit)",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "cpu",
+      "name": "Processor",
+      "minimum": "i5 8th gen or AMD equivalent",
+      "recommended": "i7 13th gen",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "ram",
+      "name": "Memory",
+      "minimum": "12 GB RAM",
+      "recommended": "16 GB RAM",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "gpu",
+      "name": "Graphics",
+      "minimum": "GTX 1060 6GB or AMD equivalent",
+      "recommended": "RTX 2070 Super",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "dx",
+      "name": "DirectX",
+      "minimum": "Version 11",
+      "recommended": "Version 11",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "name": "Storage",
+      "minimum": "31 GB available space",
+      "recommended": "31 GB available space",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "Additional notes",
+      "minimum": "Low settings, 30 FPS, Full HD, SSD Strongly Recommended",
+      "recommended": "Ultra settings, 60 FPS, Full HD, SSD Strongly Recommended",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    }
+  ]
+}

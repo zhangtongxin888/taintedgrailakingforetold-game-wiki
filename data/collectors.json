@@ -1,0 +1,109 @@
+{
+  "kind": "collectors",
+  "label": "Collector's Edition contents",
+  "checked": "2026-12-16",
+  "columns": [
+    {
+      "key": "detail",
+      "label": "Detail"
+    }
+  ],
+  "items": [
+    {
+      "id": "code",
+      "name": "Digital game code",
+      "detail": "For PC, PlayStation 5 or Xbox Series X/S",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "statue",
+      "name": "Morgana statue",
+      "detail": "Painted statue, 38 cm tall",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "pad",
+      "name": "Mouse and keyboard pad",
+      "detail": "80 cm x 30 cm",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "artbook",
+      "name": "Artbook",
+      "detail": "Hardcover, 100+ pages",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "steelcase",
+      "name": "Steelcase",
+      "detail": "Blu-ray size, with 3D embossing",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "poster",
+      "name": "Metal poster",
+      "detail": "42 cm x 30 cm",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "pin",
+      "name": "Metal pin",
+      "detail": "6 cm x 6 cm, on a backing card",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "magnet",
+      "name": "Bottle opener magnet",
+      "detail": "10 cm x 4 cm",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    }
+  ]
+}

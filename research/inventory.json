@@ -1,0 +1,22 @@
+{
+  "collectors": {
+    "source_total": 8,
+    "source": "official announcement"
+  },
+  "languages": {
+    "source_total": 12,
+    "source": "https://store.steampowered.com/app/5636180/"
+  },
+  "platforms": {
+    "source_total": 6,
+    "source": "Steam appdetails + official announcement"
+  },
+  "requirements": {
+    "source_total": 7,
+    "source": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us"
+  },
+  "screenshots": {
+    "source_total": 9,
+    "source": "Steam appdetails"
+  }
+}

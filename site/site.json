@@ -1,0 +1,94 @@
+{
+  "name": "Tainted Grail: A King Foretold Wiki",
+  "game": "Tainted Grail: A King Foretold",
+  "platform": "Steam",
+  "base_url": "https://taintedgrailakingforetold-game.wiki",
+  "lang": "en",
+  "updated": "2026-12-16",
+  "tagline": "Standalone dark fantasy RPG from Questline, coming Spring 2027 to PC, PlayStation 5 and Xbox Series X/S. Announced price $29.99.",
+  "theme": {
+    "preset": "ink",
+    "colors": {
+      "accent": "#c46764",
+      "accent_ink": "#ffffff",
+      "accent2": "#a13d65",
+      "link": "#cd7d7a"
+    },
+    "fonts": {
+      "display": "cinzel",
+      "body": "source-serif"
+    }
+  },
+  "logo": "assets/capsule.jpg",
+  "footer_note": "Unofficial fan guide to Tainted Grail: A King Foretold. Not affiliated with Questline, Awaken Realms or Valve. Tainted Grail is a trademark of its respective owner.",
+  "hero": {
+    "image": "assets/capsule-616.jpg",
+    "image_alt": "Official Steam capsule art for Tainted Grail: A King Foretold: a horned, multi-armed figure holding blue flames, with the Tainted Grail: A King Foretold logo.",
+    "layout": "split",
+    "quote": "A tale told outside of time.",
+    "badges": [
+      {
+        "label": "Release",
+        "value": "Spring 2027"
+      },
+      {
+        "label": "Announced price",
+        "value": "$29.99"
+      },
+      {
+        "label": "Platforms",
+        "value": "PC, PS5, Xbox Series X/S"
+      },
+      {
+        "auto": "updated"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Release date",
+        "url": "/release-date/"
+      },
+      {
+        "label": "Gameplay and features",
+        "url": "/gameplay/"
+      },
+      {
+        "label": "System requirements",
+        "url": "/system-requirements/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "game",
+      "label": "The game",
+      "blurb": "What the studio has shown of Tuathan: traversal, crafting and spellcrafting, and the story of the Fore-Dwellers.",
+      "image": "assets/screenshots/ss-9.jpg"
+    },
+    {
+      "id": "buy",
+      "label": "Release and buying",
+      "blurb": "Release window, announced price, platforms, PC specs, the Collector's Edition and official links.",
+      "image": "assets/screenshots/ss-8.jpg"
+    }
+  ],
+  "home": {
+    "popular": [
+      "/release-date/",
+      "/gameplay/",
+      "/traversal/",
+      "/crafting/",
+      "/story/",
+      "/system-requirements/",
+      "/collectors-edition/",
+      "/faq/",
+      "/updates/",
+      "/links/"
+    ]
+  },
+  "autolink": {
+    "enabled": true,
+    "max": 8,
+    "exclude": []
+  }
+}

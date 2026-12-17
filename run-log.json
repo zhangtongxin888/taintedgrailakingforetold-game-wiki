@@ -1,0 +1,42 @@
+{
+  "game": "Tainted Grail: A King Foretold",
+  "platform": "Steam",
+  "project_slug": "steam-5636180",
+  "appid": 5636180,
+  "domain": "taintedgrailakingforetold-game.wiki",
+  "layout": "repository root",
+  "flow": "game-wiki-site-builder",
+  "toolkit_version": "0.1.0",
+  "toolkit_commit": "374b7d1778d399d1bd03fd6b3756188bd970ae27",
+  "reference_site": "/workspace/tmp/titanic-escape-simulator-qa/repo (titanicescapesimulator-game-wiki; /workspace/roblox-sites does not exist on this box)",
+  "runner": "Grok Bot executor",
+  "form": "D",
+  "stages": [
+    {
+      "id": "0",
+      "note": "Identity confirmed on live appdetails: Tainted Grail: A King Foretold, app 5636180, Questline / Awaken Realms."
+    },
+    {
+      "id": "1",
+      "note": "Google autocomplete: release date, collector's edition, ps5, dlc, gamefound, steam, length."
+    },
+    {
+      "id": "2",
+      "note": "Facts from appdetails, store page, store description images (transcribed), and official announcement posts on the Fall of Avalon and Conquest news hubs. See RESEARCH.md."
+    },
+    {
+      "id": "3",
+      "note": "Form D, 13 pages."
+    },
+    {
+      "id": "4",
+      "note": "Pages written from official facts. Ads pending."
+    },
+    {
+      "id": "5",
+      "note": "build.py --strict passed; check.py passed; render check of 14 pages x desktop/mobile: 0 problems."
+    }
+  ],
+  "pages_total": 13,
+  "launched_at": null
+}

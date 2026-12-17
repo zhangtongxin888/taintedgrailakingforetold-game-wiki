@@ -1,0 +1,177 @@
+[
+  {
+    "url": "/",
+    "type": "home",
+    "query": [
+      "tainted grail a king foretold",
+      "tainted grail a king foretold wiki",
+      "a king foretold tainted grail",
+      "tainted grail a king foretold steam"
+    ]
+  },
+  {
+    "url": "/release-date/",
+    "type": "hub",
+    "section": "buy",
+    "nav": "Release date",
+    "query": [
+      "tainted grail a king foretold release date",
+      "tainted grail a king foretold ps5",
+      "tainted grail a king foretold price",
+      "tainted grail a king foretold xbox",
+      "tainted grail a king foretold demo"
+    ],
+    "aliases": [
+      "Release date and platforms",
+      "Platforms"
+    ]
+  },
+  {
+    "url": "/gameplay/",
+    "type": "hub",
+    "section": "game",
+    "nav": "Gameplay and features",
+    "query": [
+      "tainted grail a king foretold gameplay",
+      "tainted grail a king foretold length",
+      "tainted grail a king foretold features",
+      "tainted grail a king foretold standalone"
+    ],
+    "aliases": [
+      "Gameplay",
+      "Features"
+    ]
+  },
+  {
+    "url": "/traversal/",
+    "type": "guide",
+    "section": "game",
+    "nav": "Traversal",
+    "query": [
+      "tainted grail a king foretold spectral grapple",
+      "tainted grail a king foretold phantom glide",
+      "tainted grail a king foretold kindred bond",
+      "tainted grail a king foretold vertical open world"
+    ],
+    "aliases": [
+      "Spectral Grapple",
+      "Phantom Glide"
+    ]
+  },
+  {
+    "url": "/crafting/",
+    "type": "guide",
+    "section": "game",
+    "nav": "Crafting and spellcrafting",
+    "query": [
+      "tainted grail a king foretold crafting",
+      "tainted grail a king foretold spellcrafting",
+      "tainted grail a king foretold aspects"
+    ],
+    "aliases": [
+      "Spellcrafting",
+      "Crafting"
+    ]
+  },
+  {
+    "url": "/story/",
+    "type": "guide",
+    "section": "game",
+    "nav": "Story and setting",
+    "query": [
+      "tainted grail a king foretold story",
+      "tainted grail a king foretold tuathan",
+      "tainted grail a king foretold fore-dwellers",
+      "tainted grail a king foretold morgaine"
+    ],
+    "aliases": [
+      "Tuathan",
+      "Fore-Dwellers",
+      "Story"
+    ]
+  },
+  {
+    "url": "/system-requirements/",
+    "type": "guide",
+    "section": "buy",
+    "nav": "System requirements",
+    "data": "requirements",
+    "query": [
+      "tainted grail a king foretold system requirements",
+      "tainted grail a king foretold pc requirements",
+      "tainted grail a king foretold specs"
+    ],
+    "aliases": [
+      "PC requirements",
+      "System specs"
+    ]
+  },
+  {
+    "url": "/collectors-edition/",
+    "type": "guide",
+    "section": "buy",
+    "nav": "Collector's Edition",
+    "data": "collectors",
+    "query": [
+      "tainted grail a king foretold collector's edition",
+      "tainted grail a king foretold gamefound",
+      "tainted grail a king foretold collector"
+    ],
+    "aliases": [
+      "Collector's Edition",
+      "Gamefound"
+    ]
+  },
+  {
+    "url": "/faq/",
+    "type": "guide",
+    "section": "game",
+    "nav": "FAQ",
+    "query": [
+      "tainted grail a king foretold faq",
+      "tainted grail a king foretold dlc",
+      "tainted grail a king foretold standalone",
+      "is tainted grail a king foretold multiplayer"
+    ],
+    "aliases": [
+      "Frequently asked questions"
+    ]
+  },
+  {
+    "url": "/updates/",
+    "type": "updates",
+    "section": "buy",
+    "nav": "News and updates",
+    "data": "updates",
+    "query": [
+      "tainted grail a king foretold news",
+      "tainted grail a king foretold announcement",
+      "tainted grail a king foretold trailer"
+    ]
+  },
+  {
+    "url": "/links/",
+    "type": "links",
+    "section": "buy",
+    "nav": "Official links",
+    "data": "links",
+    "query": [
+      "tainted grail a king foretold official site",
+      "tainted grail discord",
+      "tainted grail a king foretold steam page"
+    ],
+    "aliases": [
+      "Official links"
+    ]
+  },
+  {
+    "url": "/privacy/",
+    "type": "legal",
+    "nav": "Privacy"
+  },
+  {
+    "url": "/terms/",
+    "type": "legal",
+    "nav": "Terms"
+  }
+]

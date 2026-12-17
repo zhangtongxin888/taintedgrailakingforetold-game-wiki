@@ -1,0 +1,10 @@
+{
+ "status": "pending",
+ "network": "adsterra",
+ "units": {
+  "popunder": {"enabled": true, "src": "", "delay_ms": 0, "daily_cap": 0},
+  "social_bar": {"enabled": true, "src": "", "delay_ms": 4000, "daily_cap": 3}
+ },
+ "exclude_types": ["legal", "error", "tool"],
+ "exclude_urls": []
+}

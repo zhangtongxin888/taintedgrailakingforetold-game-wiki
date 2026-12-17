@@ -1,0 +1,196 @@
+{
+  "topics": [
+    {
+      "category": "入门",
+      "topic": "新手指南",
+      "url": "/gameplay/",
+      "reason": "Game not released; gameplay and features page explains the confirmed loop."
+    },
+    {
+      "category": "入门",
+      "topic": "操作",
+      "url": "/faq/",
+      "reason": "Only full controller support (DualShock, DualSense) is listed. No key list published."
+    },
+    {
+      "category": "入门",
+      "topic": "联机或合作",
+      "url": "/faq/",
+      "reason": "Single-player and Family Sharing only. No multiplayer listed."
+    },
+    {
+      "category": "入门",
+      "topic": "存档",
+      "url": null,
+      "reason": "No save information published before release."
+    },
+    {
+      "category": "入门",
+      "topic": "常见问题",
+      "url": "/faq/",
+      "reason": "FAQ page plus home FAQ."
+    },
+    {
+      "category": "核心内容",
+      "topic": "职业或阵营",
+      "url": null,
+      "reason": "No classes published. Fore-Dwellers covered on story page."
+    },
+    {
+      "category": "核心内容",
+      "topic": "角色",
+      "url": "/story/",
+      "reason": "Prince and Morgaine named on the store; covered on story page."
+    },
+    {
+      "category": "核心内容",
+      "topic": "道具或装备",
+      "url": "/crafting/",
+      "reason": "Aspects and spell components described; no item list published."
+    },
+    {
+      "category": "核心内容",
+      "topic": "地图或关卡",
+      "url": "/story/",
+      "reason": "Tuathan is the only named region; 50 dungeons unnamed."
+    },
+    {
+      "category": "核心内容",
+      "topic": "Boss",
+      "url": null,
+      "reason": "No bosses named."
+    },
+    {
+      "category": "核心内容",
+      "topic": "Traversal",
+      "url": "/traversal/",
+      "reason": "Spectral Grapple, Phantom Glide, Kindred Bond named on the store."
+    },
+    {
+      "category": "进度",
+      "topic": "流程攻略",
+      "url": null,
+      "reason": "Unreleased; no walkthrough possible."
+    },
+    {
+      "category": "进度",
+      "topic": "成就",
+      "url": null,
+      "reason": "No achievements listed before release."
+    },
+    {
+      "category": "进度",
+      "topic": "结局",
+      "url": "/story/",
+      "reason": "Choices mentioned; no ending count published."
+    },
+    {
+      "category": "进度",
+      "topic": "隐藏内容",
+      "url": null,
+      "reason": "Nothing published."
+    },
+    {
+      "category": "策略",
+      "topic": "tier list",
+      "url": null,
+      "reason": "Unreleased; no ranking basis."
+    },
+    {
+      "category": "策略",
+      "topic": "配装",
+      "url": null,
+      "reason": "No builds published."
+    },
+    {
+      "category": "策略",
+      "topic": "通用技巧",
+      "url": "/gameplay/",
+      "reason": "Feature overview only."
+    },
+    {
+      "category": "版本",
+      "topic": "更新日志",
+      "url": "/updates/",
+      "reason": "Announcement timeline."
+    },
+    {
+      "category": "版本",
+      "topic": "路线图",
+      "url": "/updates/",
+      "reason": "Demo planned for February; no roadmap."
+    },
+    {
+      "category": "版本",
+      "topic": "试玩与正式版",
+      "url": "/release-date/",
+      "reason": "Demo planned for February."
+    },
+    {
+      "category": "购买决策",
+      "topic": "发售日和价格",
+      "url": "/release-date/",
+      "reason": "Spring 2027, $29.99 announced. Suggest: release date."
+    },
+    {
+      "category": "购买决策",
+      "topic": "平台和主机",
+      "url": "/release-date/",
+      "reason": "PC, PS5, Xbox Series X/S. Suggest: ps5."
+    },
+    {
+      "category": "购买决策",
+      "topic": "Steam Deck",
+      "url": "/release-date/",
+      "reason": "Not mentioned officially; stated as not listed."
+    },
+    {
+      "category": "购买决策",
+      "topic": "系统配置",
+      "url": "/system-requirements/",
+      "reason": "Official Windows specs."
+    },
+    {
+      "category": "购买决策",
+      "topic": "值不值得买",
+      "url": "/",
+      "reason": "Verdict boxes on home and feature pages."
+    },
+    {
+      "category": "购买决策",
+      "topic": "Collector's Edition",
+      "url": "/collectors-edition/",
+      "reason": "Suggest: collector's edition, gamefound."
+    },
+    {
+      "category": "购买决策",
+      "topic": "DLC",
+      "url": "/faq/",
+      "reason": "Suggest: dlc. Free Tuathan Bonus Content is for The Fall of Avalon."
+    },
+    {
+      "category": "状态",
+      "topic": "在线人数",
+      "url": null,
+      "reason": "Unreleased."
+    },
+    {
+      "category": "状态",
+      "topic": "服务器状态",
+      "url": null,
+      "reason": "Single-player, unreleased."
+    },
+    {
+      "category": "模组",
+      "topic": "模组",
+      "url": null,
+      "reason": "No mod support stated."
+    },
+    {
+      "category": "兑换码",
+      "topic": "codes",
+      "url": null,
+      "reason": "No codes exist; Steam game, unreleased."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "kind": "platforms",
+  "label": "Platforms",
+  "checked": "2026-12-16",
+  "columns": [
+    {
+      "key": "status",
+      "label": "Status"
+    },
+    {
+      "key": "when",
+      "label": "Release"
+    },
+    {
+      "key": "price",
+      "label": "Price"
+    }
+  ],
+  "items": [
+    {
+      "id": "pc",
+      "name": "PC (Steam)",
+      "status": "Coming soon, wishlist open",
+      "when": "Spring 2027; Steam page says To be announced",
+      "price": "$29.99 announced; no Steam price listed yet",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        },
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "ps5",
+      "name": "PlayStation 5",
+      "status": "Announced",
+      "when": "Spring 2027",
+      "price": "$29.99 announced",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        },
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134416",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox Series X/S",
+      "status": "Announced",
+      "when": "Spring 2027",
+      "price": "$29.99 announced",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        },
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134416",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "mac",
+      "name": "Mac",
+      "status": "Not listed (Steam flag false)",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "status": "Not listed (Steam flag false)",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "deck",
+      "name": "Steam Deck",
+      "status": "Not mentioned in official sources",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    }
+  ]
+}

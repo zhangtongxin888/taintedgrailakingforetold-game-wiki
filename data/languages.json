@@ -1,0 +1,189 @@
+{
+  "kind": "languages",
+  "label": "Languages",
+  "checked": "2026-12-16",
+  "columns": [
+    {
+      "key": "interface",
+      "label": "Interface"
+    },
+    {
+      "key": "audio",
+      "label": "Full audio"
+    },
+    {
+      "key": "subtitles",
+      "label": "Subtitles"
+    }
+  ],
+  "items": [
+    {
+      "id": "english",
+      "name": "English",
+      "interface": "Yes",
+      "audio": "Yes",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "french",
+      "name": "French",
+      "interface": "Yes",
+      "audio": "No",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "italian",
+      "name": "Italian",
+      "interface": "Yes",
+      "audio": "No",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "german",
+      "name": "German",
+      "interface": "Yes",
+      "audio": "No",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "spanish-spain",
+      "name": "Spanish - Spain",
+      "interface": "Yes",
+      "audio": "No",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "traditional-chinese",
+      "name": "Traditional Chinese",
+      "interface": "Yes",
+      "audio": "No",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "simplified-chinese",
+      "name": "Simplified Chinese",
+      "interface": "Yes",
+      "audio": "No",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "czech",
+      "name": "Czech",
+      "interface": "Yes",
+      "audio": "No",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "japanese",
+      "name": "Japanese",
+      "interface": "Yes",
+      "audio": "No",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "polish",
+      "name": "Polish",
+      "interface": "Yes",
+      "audio": "No",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "portuguese-brazil",
+      "name": "Portuguese - Brazil",
+      "interface": "Yes",
+      "audio": "No",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "russian",
+      "name": "Russian",
+      "interface": "Yes",
+      "audio": "No",
+      "subtitles": "Yes",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    }
+  ]
+}

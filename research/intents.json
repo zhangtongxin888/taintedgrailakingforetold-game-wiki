@@ -1,0 +1,65 @@
+[
+  {
+    "query": "tainted grail a king foretold release date",
+    "intent": "状态",
+    "evidence": "Google autocomplete",
+    "priority": 1,
+    "page": "/release-date/"
+  },
+  {
+    "query": "tainted grail a king foretold collector's edition",
+    "intent": "购买决策",
+    "evidence": "Google autocomplete",
+    "priority": 1,
+    "page": "/collectors-edition/"
+  },
+  {
+    "query": "tainted grail a king foretold ps5",
+    "intent": "购买决策",
+    "evidence": "Google autocomplete",
+    "priority": 1,
+    "page": "/release-date/"
+  },
+  {
+    "query": "tainted grail a king foretold dlc",
+    "intent": "状态",
+    "evidence": "Google autocomplete",
+    "priority": 2,
+    "page": "/faq/"
+  },
+  {
+    "query": "tainted grail a king foretold gamefound",
+    "intent": "导航",
+    "evidence": "Google autocomplete",
+    "priority": 2,
+    "page": "/collectors-edition/"
+  },
+  {
+    "query": "tainted grail a king foretold steam",
+    "intent": "导航",
+    "evidence": "Google autocomplete",
+    "priority": 2,
+    "page": "/"
+  },
+  {
+    "query": "tainted grail a king foretold length",
+    "intent": "购买决策",
+    "evidence": "Google autocomplete",
+    "priority": 3,
+    "page": "/gameplay/"
+  },
+  {
+    "query": "tainted grail a king foretold system requirements",
+    "intent": "购买决策",
+    "evidence": "推断",
+    "priority": 4,
+    "page": "/system-requirements/"
+  },
+  {
+    "query": "tainted grail a king foretold gameplay",
+    "intent": "购买决策",
+    "evidence": "推断",
+    "priority": 4,
+    "page": "/gameplay/"
+  }
+]

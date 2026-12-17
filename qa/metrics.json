@@ -1,0 +1,105 @@
+{
+ "pages": 14,
+ "metrics": {
+  "content_pages": 10,
+  "thin_pages": [],
+  "dirty_pages": {},
+  "share_300_words": 1.0,
+  "words_median": 480.5,
+  "words_p10": 362,
+  "words_total": 4961,
+  "body_links_median": 5.0,
+  "body_links_under_3": [],
+  "article_pages_300_1200": 10,
+  "pages_with_table": 7,
+  "advice_per_1000_words": 7.1,
+  "source_talk_pages": {},
+  "source_talk_per_1000_words": 0.0,
+  "fake_test_pages": [],
+  "faq_pages": 10,
+  "sidebar_pages": 10,
+  "imgs_without_size": [],
+  "home": {
+   "words": 947,
+   "links": 66,
+   "image_near_top": true,
+   "table_before_image": false,
+   "nav_toggle": true
+  }
+ },
+ "mechanical": {
+  "坏链": [],
+  "缺图或缺资源": [],
+  "重复的 title": [],
+  "缺 title": [],
+  "重复的 description": [],
+  "缺 description": [],
+  "重复的 H1": [],
+  "H1 不是恰好一个": [],
+  "缺 canonical": [],
+  "html lang 缺失": [],
+  "sitemap 与页面不一致": [],
+  "缺 robots.txt 或 404": [],
+  "法律页或 404 有广告代码": []
+ },
+ "bench": {},
+ "bench_dedicated": 0,
+ "topics": {
+  "total": 32,
+  "covered": 20,
+  "gaps": [
+   "入门/存档: No save information published before release.",
+   "核心内容/职业或阵营: No classes published. Fore-Dwellers covered on story page.",
+   "核心内容/Boss: No bosses named.",
+   "进度/流程攻略: Unreleased; no walkthrough possible.",
+   "进度/成就: No achievements listed before release.",
+   "进度/隐藏内容: Nothing published.",
+   "策略/tier list: Unreleased; no ranking basis.",
+   "策略/配装: No builds published.",
+   "状态/在线人数: Unreleased.",
+   "状态/服务器状态: Single-player, unreleased.",
+   "模组/模组: No mod support stated.",
+   "兑换码/codes: No codes exist; Steam game, unreleased."
+  ],
+  "url_missing_in_out": [],
+  "gap_without_reason": []
+ },
+ "entities": {
+  "collectors": {
+   "source_total": 8,
+   "in_data": 8,
+   "with_page": 0,
+   "shown": 8,
+   "not_shown": []
+  },
+  "languages": {
+   "source_total": 12,
+   "in_data": 12,
+   "with_page": 0,
+   "shown": 12,
+   "not_shown": []
+  },
+  "platforms": {
+   "source_total": 6,
+   "in_data": 6,
+   "with_page": 0,
+   "shown": 6,
+   "not_shown": []
+  },
+  "requirements": {
+   "source_total": 7,
+   "in_data": 7,
+   "with_page": 0,
+   "shown": 7,
+   "not_shown": []
+  },
+  "snapshot": {
+   "source_total": null,
+   "in_data": 9,
+   "with_page": 0,
+   "shown": 9,
+   "not_shown": []
+  }
+ },
+ "passed": true
+}

@@ -1,0 +1,131 @@
+{
+  "kind": "snapshot",
+  "label": "Steam snapshot",
+  "checked": "2026-12-16",
+  "columns": [
+    {
+      "key": "detail",
+      "label": "Detail"
+    }
+  ],
+  "items": [
+    {
+      "id": "developer",
+      "name": "Developer",
+      "detail": "Questline",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "publisher",
+      "name": "Publisher",
+      "detail": "Awaken Realms",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "name": "Release",
+      "detail": "Spring 2027 (exact date not announced; Steam shows \"To be announced\")",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        },
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "name": "Announced price",
+      "detail": "$29.99 or regional equivalent",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "platforms",
+      "name": "Announced platforms",
+      "detail": "PC, PlayStation 5, Xbox Series X/S",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "genres",
+      "name": "Genres",
+      "detail": "Action, Adventure, Indie, RPG",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "mode",
+      "name": "Mode",
+      "detail": "Single-player",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "length",
+      "name": "Length",
+      "detail": "20-25 hours (announcement: around 20-25+ hours)",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/5636180/",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        },
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134105",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "controller",
+      "name": "Controller",
+      "detail": "Full controller support, DualShock and DualSense",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/api/appdetails?appids=5636180&l=english&cc=us",
+          "seen": "2026-12-16",
+          "status": "已确认"
+        }
+      ]
+    }
+  ]
+}
